@@ -1,0 +1,45 @@
+name: refresh snapshot
+
+on:
+  schedule:
+    - cron: "30 4 * * 1"   # Mondays, 10:00 IST
+  push:
+    branches: [main]
+    paths-ignore:
+      - "api/**"
+      - "data/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-snapshot
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python3 -m unittest -q test_analysis.py
+      - name: Fetch
+        run: python3 fetch.py
+      - name: Analyse
+        run: python3 analyse.py
+      - name: Commit the snapshot
+        run: |
+          git config user.name "mainstay-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add api/v1
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git commit -m "chore: refresh snapshot"
+          git pull --rebase --autostash origin main
+          git push
