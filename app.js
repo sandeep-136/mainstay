@@ -50,7 +50,7 @@ function overview() {
     <p class="lede">The most-downloaded Python packages, read from PyPI's own 30-day download counts and each package's registry page. Two questions: how concentrated the ecosystem is, and how much of its weight sits in packages that have not shipped in years.</p>
     <div class="grid">
       <div class="stat"><b>${pct(s.concentration.top100_share)}</b><span>of downloads, top 100</span></div>
-      <div class="stat"><b>${pct(s.concentration.dormant_download_share)}</b><span>no release in 2 years</span></div>
+      <div class="stat"><b>${pct(s.recency.dormant_download_share)}</b><span>no release in 2 years</span></div>
       <div class="stat"><b>${s.concentration.gini.toFixed(3)}</b><span>Gini of downloads</span></div>
       <div class="stat"><b>${big(s.downloads_total)}</b><span>downloads, 30 days</span></div>
     </div>
