@@ -1,0 +1,195 @@
+{
+ "built_at": "2026-12-25T10:08:06.148265Z",
+ "concentration": {
+  "gini": 0.6859,
+  "hhi": 0.00406,
+  "top100_share": 0.5328,
+  "top10_share": 0.1161,
+  "top500_share": 0.8891
+ },
+ "dependencies": {
+  "max_requires": 928,
+  "median_requires": 3.0,
+  "share_with_none": 0.2533
+ },
+ "downloads_total": 145373789156,
+ "lorenz": [
+  {
+   "downloads": 0.0,
+   "packages": 0.0
+  },
+  {
+   "downloads": 0.0049,
+   "packages": 0.05
+  },
+  {
+   "downloads": 0.0103,
+   "packages": 0.1
+  },
+  {
+   "downloads": 0.0162,
+   "packages": 0.15
+  },
+  {
+   "downloads": 0.0226,
+   "packages": 0.2
+  },
+  {
+   "downloads": 0.0297,
+   "packages": 0.25
+  },
+  {
+   "downloads": 0.0377,
+   "packages": 0.3
+  },
+  {
+   "downloads": 0.0469,
+   "packages": 0.35
+  },
+  {
+   "downloads": 0.0574,
+   "packages": 0.4
+  },
+  {
+   "downloads": 0.0692,
+   "packages": 0.45
+  },
+  {
+   "downloads": 0.0828,
+   "packages": 0.5
+  },
+  {
+   "downloads": 0.0987,
+   "packages": 0.55
+  },
+  {
+   "downloads": 0.1175,
+   "packages": 0.6
+  },
+  {
+   "downloads": 0.14,
+   "packages": 0.65
+  },
+  {
+   "downloads": 0.1689,
+   "packages": 0.7
+  },
+  {
+   "downloads": 0.2057,
+   "packages": 0.75
+  },
+  {
+   "downloads": 0.2562,
+   "packages": 0.8
+  },
+  {
+   "downloads": 0.3234,
+   "packages": 0.85
+  },
+  {
+   "downloads": 0.4213,
+   "packages": 0.9
+  },
+  {
+   "downloads": 0.5939,
+   "packages": 0.95
+  },
+  {
+   "downloads": 1.0,
+   "packages": 1.0
+  }
+ ],
+ "packages": 1200,
+ "recency": {
+  "buckets": [
+   {
+    "download_share": 0.3913,
+    "downloads": 56890167979,
+    "label": "<30 days",
+    "packages": 464
+   },
+   {
+    "download_share": 0.3028,
+    "downloads": 44021229770,
+    "label": "30-90 days",
+    "packages": 271
+   },
+   {
+    "download_share": 0.1629,
+    "downloads": 23674715089,
+    "label": "90-365 days",
+    "packages": 197
+   },
+   {
+    "download_share": 0.0707,
+    "downloads": 10282554811,
+    "label": "1-2 years",
+    "packages": 110
+   },
+   {
+    "download_share": 0.0723,
+    "downloads": 10505121507,
+    "label": "over 2 years",
+    "packages": 158
+   }
+  ],
+  "dormant_days": 730,
+  "dormant_download_share": 0.0723,
+  "dormant_examples": [
+   {
+    "days_since_release": 750,
+    "downloads": 969905103,
+    "name": "six",
+    "rank": 28
+   },
+   {
+    "days_since_release": 1593,
+    "downloads": 578333381,
+    "name": "mdurl",
+    "rank": 57
+   },
+   {
+    "days_since_release": 1033,
+    "downloads": 519182005,
+    "name": "sniffio",
+    "rank": 68
+   },
+   {
+    "days_since_release": 909,
+    "downloads": 374304656,
+    "name": "openpyxl",
+    "rank": 101
+   },
+   {
+    "days_since_release": 790,
+    "downloads": 369263433,
+    "name": "et-xmlfile",
+    "rank": 102
+   },
+   {
+    "days_since_release": 1097,
+    "downloads": 335838404,
+    "name": "distro",
+    "rank": 111
+   },
+   {
+    "days_since_release": 1158,
+    "downloads": 319860344,
+    "name": "shellingham",
+    "rank": 113
+   },
+   {
+    "days_since_release": 1183,
+    "downloads": 296092837,
+    "name": "defusedxml",
+    "rank": 120
+   }
+  ],
+  "dormant_packages": 158
+ },
+ "source": {
+  "downloads": "top-pypi-packages 30-day counts, built from PyPI download logs",
+  "downloads_updated": "2026-12-01 06:58:41",
+  "registry": "pypi.org/pypi/<package>/json"
+ }
+}
